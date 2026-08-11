@@ -1,0 +1,70 @@
+{
+  "international_series_status": "PROVISIONAL",
+  "international_construction": "1928-1996 developed ex-US cap-weighted proxy; 1997-2015 VGTSX; 2016-2025 Vanguard spliced benchmark.",
+  "emerging_markets_note": "Broad free value-weighted EM return data are robust from about 1990 onward (Fama/French). Pre-1990 full VXUS-like EM coverage is not available in the chosen free sources, so the pre-1997 proxy remains developed-only.",
+  "scenario_results": {
+    "90% US / 10% Treasury": {
+      "portfolio": 1000000,
+      "years": 30,
+      "allocation": {
+        "US_Equity": 0.9,
+        "US_10Y_Treasury": 0.1
+      },
+      "base_spending": 42137,
+      "base_success_rate": 0.9130434782608695,
+      "sequences": 69,
+      "lower_guardrail": 777295,
+      "lower_success_rate": 0.7101449275362319,
+      "upper_guardrail": 1118233,
+      "upper_success_rate": 1.0
+    },
+    "85% US / 10% Treasury / 5% Intl": {
+      "portfolio": 1000000,
+      "years": 30,
+      "allocation": {
+        "US_Equity": 0.85,
+        "US_10Y_Treasury": 0.1,
+        "International_Equity": 0.05
+      },
+      "base_spending": 43071,
+      "base_success_rate": 0.9130434782608695,
+      "sequences": 69,
+      "lower_guardrail": 789950,
+      "lower_success_rate": 0.7101449275362319,
+      "upper_guardrail": 1125153,
+      "upper_success_rate": 1.0
+    },
+    "80% US / 10% Treasury / 10% Intl": {
+      "portfolio": 1000000,
+      "years": 30,
+      "allocation": {
+        "US_Equity": 0.8,
+        "US_10Y_Treasury": 0.1,
+        "International_Equity": 0.1
+      },
+      "base_spending": 43976,
+      "base_success_rate": 0.9130434782608695,
+      "sequences": 69,
+      "lower_guardrail": 796429,
+      "lower_success_rate": 0.7101449275362319,
+      "upper_guardrail": 1132579,
+      "upper_success_rate": 1.0
+    },
+    "75% US / 10% Treasury / 15% Intl": {
+      "portfolio": 1000000,
+      "years": 30,
+      "allocation": {
+        "US_Equity": 0.75,
+        "US_10Y_Treasury": 0.1,
+        "International_Equity": 0.15
+      },
+      "base_spending": 44298,
+      "base_success_rate": 0.9130434782608695,
+      "sequences": 69,
+      "lower_guardrail": 796090,
+      "lower_success_rate": 0.7101449275362319,
+      "upper_guardrail": 1126511,
+      "upper_success_rate": 1.0
+    }
+  }
+}
